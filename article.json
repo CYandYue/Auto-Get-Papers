@@ -1,5 +1,73 @@
 [
   {
+    "title": "Vibe Coding Reality: Rapid Prototyping of Spatially Aware Augmented Reality Applications",
+    "url": "http://arxiv.org/abs/2611.37505v1",
+    "arxiv_id": "2611.37505v1",
+    "authors": [
+      "Jan Kolberg",
+      "Michael Pabst",
+      "Shohei Mori",
+      "Dieter Schmalstieg"
+    ],
+    "published": "2026-11-27T14:15:35+00:00",
+    "summary": "Vibe coding, the creation of software through natural-language prompts, has transformed application prototyping. However, Augmented Reality (AR) has remained out of reach: Coding agents know nothing about the physical environment an AR application will run in. We close this gap by combining a semantic scene graph with a vibe coding agent. While writing code, the agent queries this structure for objects, spatial and semantic relationships. The vibe-coded application inspects the live environment model at runtime to stay consistent with reality. To demonstrate versatility, we recreate 16 published AR applications and evaluate 120 vibe coding examples. We report an expert study in which 10 participants created 40 spatially registered applications using devices connected to the Internet of Things. Overall, 87.5% of the participants' applications were rated successful at a median of two prompts, with a mean SUS score of 85, confirming the system as a rapid prototyping tool for situated AR."
+  },
+  {
+    "title": "Reusing Scene-Graph Readouts Across Asynchronous Robot Updates",
+    "url": "http://arxiv.org/abs/2611.37380v1",
+    "arxiv_id": "2611.37380v1",
+    "authors": [
+      "Yilun Wu",
+      "Ying Liu",
+      "Yunjian Zhang",
+      "Aobo Li",
+      "Mu-Jiang-Shan Wang"
+    ],
+    "published": "2026-11-27T12:47:52+00:00",
+    "summary": "A robot policy may finish decoding after its input scene graph has changed. We test whether a delayed readout still equals the readout on the latest committed snapshot. The runtime propagates local edits through a message-passing encoder and stamps the final-layer rows read by each request. For fixed local layers and declared inputs, a structural induction gives a sufficient condition for exact reuse. On a 4,097-node spatial lattice driven by recorded gripper traces, the median update time fell from 3.81 ms for full recomputation to 0.097 ms for incremental refresh. Six manipulation tasks with only two to eight tracked objects gave the opposite result. Including thread handoff, the learned motion head and software receipt, the 99th percentile was 0.309 ms for preallocated full recomputation and 0.446 ms for directed local refresh. Under two directed update traces with reordered inputs, slot replacements and model changes, the guard released 221 of 654 delayed readouts. Every release agreed with an independent full oracle. In a separate 64-slot stress test, checking object identity, model and decoder context together with local edits released 5,053 of 15,984 delayed requests without a stale acceptance. For small prebuilt host graphs, a captured GPU forward pass including transfers was slower than the CPU and drew 25.41 W at the discrete board under sustained execution. Shared-slot arbitration also required comparable clocks across sensors."
+  },
+  {
+    "title": "VimRobo: Empowering Spatio-Temporal Reasoning over Long-Horizon Embodied Experience via In-Context Scene Relation Reconstruction",
+    "url": "http://arxiv.org/abs/2611.37268v1",
+    "arxiv_id": "2611.37268v1",
+    "authors": [
+      "Qiuchen Wang",
+      "Shunyu Liu",
+      "Junjie Zhang",
+      "Yilun Kong",
+      "Zheng Zhang",
+      "Dacheng Tao"
+    ],
+    "published": "2026-11-27T11:08:12+00:00",
+    "summary": "Reasoning over long-horizon embodied experience requires models to understand how visual evidence relates to motion, location, and time. However, existing methods reconstruct scenes or build explicit scene graphs offline, providing limited flexibility for organizing task-relevant evidence across instances within the model's context. We introduce VimRobo for online, in-context reconstruction of task-relevant scene relations. Our pilot study examines how memory representations and retrieval perspectives influence evidence localization and end-to-end accuracy. Building on these findings, we propose visual and motion memory from embodied experience and design multi-perspective memory retrieval to distinguish semantically similar observations using spatial or temporal task anchors. We further introduce in-context scene relation reconstruction, using task-specific skills to organize and visually verify retrieved evidence within this memory, shaping the agent's context for reasoning about scene relations. For training and evaluation, we develop a Q&A synthesis pipeline and construct RoboMemBench to assess cross-instance reasoning. Experiments on various embodied memory benchmarks demonstrate gains over baselines in descriptive, spatial, and temporal reasoning. Our code is available at https://github.com/AtomRecur/VimRobo."
+  },
+  {
+    "title": "Scene-Graph Steering for Video Diffusion Models",
+    "url": "http://arxiv.org/abs/2611.37241v1",
+    "arxiv_id": "2611.37241v1",
+    "authors": [
+      "Leonardo Stoppani",
+      "Donald Shenaj",
+      "Davide Bacciu"
+    ],
+    "published": "2026-11-27T10:52:59+00:00",
+    "summary": "Text-to-video diffusion models can generate remarkable videos, but still struggle when prompts involve multiple relations between objects, often missing or misplacing some of them. Existing approaches tackle this problem using box-based guidance to enforce the desired relations. However, this requires defining the scene layout in advance, manually or using an LLM, for every prompt. This makes the process impractical when scaling to more complex scenes, as it relies on a fixed layout that does not account for what the generator actually produces. We address these limitations by introducing GraphSteer, a plug-and-play method that uses scene graphs to guide generation towards satisfying multiple relations, without requiring any predefined layout. GraphSteer represents the prompt as a scene graph, whose nodes are objects and whose edges describe their spatial relations. We design a Graph Scorer Module that scores every edge directly from cross-attention, so all relations are optimized through a single joint loss. We also observe that existing text-to-video benchmarks are not designed to evaluate multiple relations jointly, making it difficult to identify individual relation failures or assess whether all relations hold in the same video. To address this, we introduce multi-relation prompts and a global preference score based on pairwise VLM judgments. On CogVideoX-5b, GraphSteer improves the T2V-CompBench spatial score from 0.545 to 0.631 and multi-relation per-edge accuracy from 0.225 to 0.392. Finally, we show that GraphSteer transfers zero-shot to different video generation architectures, including Wan2.2-A14B and HunyuanVideo, without retraining."
+  },
+  {
+    "title": "BrainSG: Beyond Object to Relation Understanding via Multimodal Vision-Brain Scene Graph Generation",
+    "url": "http://arxiv.org/abs/2611.35289v1",
+    "arxiv_id": "2611.35289v1",
+    "authors": [
+      "Hoang-Quan Nguyen",
+      "Quyen-Nang Bui",
+      "Suhyun Kim",
+      "Hojin Jang",
+      "Khoa Luu"
+    ],
+    "published": "2026-11-25T22:46:43+00:00",
+    "summary": "Decoding scene structure from brain activity requires recovering not only which objects are present, but also how they relate. Existing brain-decoding benchmarks mainly evaluate reconstructed images or videos, predicted object categories, captions, or global image-text embeddings. These evaluations can show that a decoder recovers the objects and general meaning of a scene, but they do not explicitly evaluate whether two objects are connected by the correct predicate, whether the relation is reversed, or whether its roles are assigned to the correct object instances. To address this gap, we first introduce BrainSG-Bench, a new structured vision-brain scene-graph dataset and evaluation benchmark. It provides two forms of structured relational supervision that prior brain-decoding benchmarks lack: human-audited directed scene graphs and neuroscience-expert annotations of hypothesized cognitive functions and regional involvement. BrainSG-Bench supports three complementary tasks: graph retrieval, relation decoding with known objects, and complete scene-graph generation. In addition, to address limited paired supervision and variable signal reliability, we propose BrainSG, a brain-to-graph model with noise-adaptive prior attention. The model represents fMRI signals as ROI tokens and estimates ROI-token reliability directly from the input brain signals during inference, adapting predicate-conditioned attention guided by a fixed predicate-to-ROI prior. On BrainSG-Bench, BrainSG achieves 45.6% Recall@5 for graph retrieval and triplet F1 scores of 57.4% for relation decoding with known objects and 31.1% for scene-graph generation. Together, BrainSG-Bench and BrainSG establish a new framework for studying how structured supervision of brain signals can support relational decoding."
+  },
+  {
     "title": "How Well Do Vision-Language Scene Graphs Serve as Memory for Embodied Question Answering?",
     "url": "http://arxiv.org/abs/2611.34745v1",
     "arxiv_id": "2611.34745v1",
