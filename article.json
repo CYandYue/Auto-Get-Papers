@@ -1,5 +1,33 @@
 [
   {
+    "title": "DOMINO: A Cause-and-Effect-Aware Graph-based Agent and Real-World Benchmark for Physically Plausible Multi-Turn Image Editing",
+    "url": "http://arxiv.org/abs/2611.39488v1",
+    "arxiv_id": "2611.39488v1",
+    "authors": [
+      "Jeahun Sung",
+      "Seungho Choi",
+      "Taekyung Kim",
+      "Jihyong Oh"
+    ],
+    "published": "2026-11-29T09:28:28+00:00",
+    "summary": "Instruction-guided image editors can perform requested edits while overlooking their physical consequences. In multi-turn editing, these consequences depend on states established by earlier edits, requiring both physical updates and state preservation. To this end, we propose DOMINO, a training-free, cause-and-effect-aware graph-based agent for physically plausible multi-turn image editing. Our framework consists of two stages: cause-and-effect-aware planning (Stage 1) and physically plausible image editing (Stage 2). In Stage 1, Weaver builds a scene graph of physical states and interactions to support reasoning about physical consequences. Using this graph, Forecaster infers these consequences and constructs an editing plan specifying which attributes to update or preserve. Sentinel reviews the plan for physical plausibility and conflicts between update and preservation requirements, providing feedback for refinement. In Stage 2, Consequence-to-Region Attention (CRA) translates the reviewed plan into spatial guidance for a frozen editor. Each edited image provides the scene state for planning the next turn. We further construct DOMINO-Bench, a real-world benchmark comprising 151 editing sequences with single- and mixed-physics scenarios. It uses photographed outcomes to evaluate physical consequences and cause-and-effect continuity, testing how earlier changes affect later outcomes. Together, the framework and benchmark connect physical reasoning, spatial edit control, and real-world evaluation of state consistency across successive edits."
+  },
+  {
+    "title": "O-STaR: Open-Vocabulary Object Search through Spatio-Temporal Reasoning on Furniture-Anchored Scene Graphs",
+    "url": "http://arxiv.org/abs/2611.39028v1",
+    "arxiv_id": "2611.39028v1",
+    "authors": [
+      "Rohit Menon",
+      "Gokul Krishna Chenchani",
+      "Yasmin Schmiede",
+      "Niklas Mueller-Goldingen",
+      "Hermann Blum",
+      "Maren Bennewitz"
+    ],
+    "published": "2026-11-28T18:29:15+00:00",
+    "summary": "Locating everyday objects in dynamic home environments is challenging for service robots because observations are sparse and objects may be relocated between searches, without the robot's knowledge. In this paper, we study on-demand episodic object search in semi-structured homes. To solve this task, we propose Open-vocabulary Object Search through Spatio-Temporal Reasoning (O-STaR), which combines semantic placement priors, geometric pruning of compartments, and persistent object-location beliefs using sparse furniture-anchored scene graphs. A large language model (LLM) annotates the scene graph with inspection affordances, ranks furniture-level object locations, and provides an object-category size prior. O-STaR then grounds these outputs in the annotated scene graph and down-weights concealed locations that geometrically cannot contain the target. Target and incidental observations update the object-location beliefs across queries, while the affordances determine how locations are inspected. Long-term evaluations on HOMER+ and DynamicTHOR show that O-STaR significantly outperforms static and push-back LLM ranking methods. Furthermore, real-world robotic experiments demonstrate that our framework supports scene-graph-based search reasoning and embodied inspection, increasing search success from 53.3% for a baseline inspection policy to 86.7% for O-STaR."
+  },
+  {
     "title": "Vibe Coding Reality: Rapid Prototyping of Spatially Aware Augmented Reality Applications",
     "url": "http://arxiv.org/abs/2611.37505v1",
     "arxiv_id": "2611.37505v1",
