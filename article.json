@@ -1,5 +1,71 @@
 [
   {
+    "title": "EcoLGS: Economical Language Gaussian Splatting for 3D Semantic Understanding",
+    "url": "http://arxiv.org/abs/2612.03828v1",
+    "arxiv_id": "2612.03828v1",
+    "authors": [
+      "Mengjiao Ma",
+      "Deheng Zhang",
+      "Xiaoye Wang",
+      "Runyi Yang",
+      "Lei Sun",
+      "Luc Van Gool",
+      "Danda Pani Paudel"
+    ],
+    "published": "2026-12-02T13:34:30+00:00",
+    "summary": "Language Gaussian Splatting (LGS) enables open-vocabulary interaction with 3D scenes, but assigning high-dimensional semantic features to large scene Gaussians requires substantial storage and computational costs. A straightforward solution is to compress the RGB Gaussian representation before constructing the semantic fields. However, naive subsampling degrades semantic performance, while rendering-based compression remains costly. We introduce EcoLGS, which represents the dense Gaussian Splatting as a sparse semantic field. EcoLGS has three stages: Importance Sampling, Position-Fixed RGB Refinement, and Feature Lifting. Given a controlled budget, Importance Sampling ranks the dense Gaussians by a deterministic score of their native Gaussian attributes and keeps the top M. Position-Fixed RGB Refinement then optimizes their scales, rotations, opacities, and colors with a photometric loss, so that the few retained Gaussians cover the whole scene space.~Finally, training-free multi-view lifting assigns a language feature to each Gaussian. Experiments demonstrate that EcoLGS achieves state-of-the-art 2D and 3D open-vocabulary understanding under tight Gaussian budgets, maintaining performance comparable to dense representations while requiring 10.X less budget. Beyond open-vocabulary understanding, EcoLGS enables efficient scene-level relational understanding by preserving rich semantic information with far fewer Gaussians, supporting applications such as 3D scene graph generation, GaussianVLM reasoning, and feed-forward 3DGS encoding in complex environments. Our source code will be publicly available."
+  },
+  {
+    "title": "From Demonstrations to Symbolic Planning: Robotic Scene Graph Generation via Symbolic-Consistent Temporal Abstraction",
+    "url": "http://arxiv.org/abs/2612.01741v1",
+    "arxiv_id": "2612.01741v1",
+    "authors": [
+      "Haoyi Zheng",
+      "Daniel Sliwowski",
+      "Dongheui Lee"
+    ],
+    "published": "2026-12-01T13:03:41+00:00",
+    "summary": "Robotic demonstrations provide a rich source of task knowledge, which could be leveraged for robotic task planning. Explicit symbolic representations offer a structured interface between robotic observations and symbolic planning, enabling task knowledge to be reused across different tasks. However, constructing planning-ready symbolic representations from robotic demonstrations remains challenging, particularly in achieving temporally consistent abstraction and accurately grounded symbolic states. We propose a framework that converts robotic demonstrations into planning-ready symbolic representations by first segmenting demonstrations into symbolically consistent segments and then generating a symbolic scene graph for each segment through robot-prior-informed reasoning. The resulting scene graphs are further lifted into reusable Planning Domain Definition Language (PDDL) operators for downstream symbolic planning. Experiments on a multi-task manipulation dataset show that our method produces more accurate and planning-ready scene graphs than existing zero-shot baselines while avoiding excessive VLM inference. We further demonstrate a pipeline that reuses the automatically lifted symbolic operators for planning on previously unseen real-world tasks."
+  },
+  {
+    "title": "Explaining Knowledge Utilization in Heterogeneous GNNs for 3D Semantic Scene Graphs",
+    "url": "http://arxiv.org/abs/2612.01472v1",
+    "arxiv_id": "2612.01472v1",
+    "authors": [
+      "Tim Stelzner",
+      "Marian Renz",
+      "Felix Igelbrink",
+      "Martin Atzmueller"
+    ],
+    "published": "2026-12-01T10:19:26+00:00",
+    "summary": "3D Semantic Scene Graphs (3DSSGs) are an essential representation for embodied AI, effectively modeling environments by combining geometry, semantics, and relational information. Such 3DSSGs can be inferred using specialized heterogeneous Graph Neural Networks (Heterogeneous GNNs (H-GNNs)) by integrating complex, multi-modal sensory observations, which are increasingly augmented with external knowledge graphs (KGs) to improve relational reasoning. However, the black-box nature of these models obscures their internal decision-making processes, making it difficult to determine whether predictions genuinely rely on the integrated semantic priors or merely exploit sensor-data-based correlations. To address this transparency gap, we introduce a diagnostic evaluation framework for the systematic quantification of knowledge utilization in knowledge-augmented H-GNNs. We adapt existing Explainable AI (XAI) methods for heterogeneous graph structures and propose specialized metrics to quantify topological enrichment and semantic concept alignment. Our evaluation reveals a disconnect: without explicit architectural constraints, baseline models largely bypass the semantic structures of the Knowledge Graph (KG) in favor of learned, data-driven visual shortcuts. When we introduce architectural gating constraints to enforce semantic alignment, concept-level utilization drastically increases. Crucially, however, this enforcement triggers a substantial drop in relationship prediction performance. For the architecture and knowledge graph examined here, our findings question how effectively the integrated semantics are utilized, and they demonstrate that XAI can serve not only as a post-hoc descriptive tool but as a structural diagnostic instrument for examining symbolic knowledge integration in deep networks."
+  },
+  {
+    "title": "Beyond Accuracy: Evaluating Evidence Preservation under Visual Token Pruning in MLLMs",
+    "url": "http://arxiv.org/abs/2612.01178v1",
+    "arxiv_id": "2612.01178v1",
+    "authors": [
+      "Kahyeon Kim",
+      "Byeonggeuk Lim",
+      "YoungBin Kim"
+    ],
+    "published": "2026-12-01T07:30:03+00:00",
+    "summary": "Multimodal large language models (MLLMs) achieve strong performance across vision--language tasks, but processing hundreds of visual tokens incurs substantial inference cost. Visual token pruning reduces this overhead, yet current evaluations mainly focus on aggregate accuracy and efficiency. This leaves an important question unanswered: does pruning preserve question-relevant visual evidence associated with correct prediction? We study this from an evidence-centric perspective by aligning retained tokens with scene-graph, OCR, and object annotations. Using token-count-matched restoration of dropped evidence and non-evidence tokens, we test whether evidence loss contributes to pruning-induced errors. Across multiple pruning methods, token budgets, and MLLMs, restoring evidence yields substantially greater recovery than restoring the same number of non-evidence tokens, while similar task accuracy can conceal markedly different evidence-preservation behavior. Our findings highlight evidence preservation as an important complementary criterion for evaluating visual token pruning."
+  },
+  {
+    "title": "PumpKin: Shared-Dynamics Imagination Approach to Long-tailed Video Scene Graph Generation",
+    "url": "http://arxiv.org/abs/2612.00182v1",
+    "arxiv_id": "2612.00182v1",
+    "authors": [
+      "Huu-Thien Tran",
+      "Thanh-Dat Truong",
+      "Nemanja Djuric",
+      "Khoa Luu"
+    ],
+    "published": "2026-11-30T19:02:17+00:00",
+    "summary": "Video scene graph generation learns evolving relationships from annotations with highly unequal predicate frequencies. Class balancing adjusts the influence of tail relations, but their few observations may still cover only a narrow range of interaction states. We investigate whether dynamical kinship, shared patterns of interaction-state evolution across predicates, can help supply some of this missing variation. A balanced-risk analysis separates class-prior correction from the estimation of within-relation losses. It also characterizes the mismatch introduced by imagined states and identifies when screening reduces contamination without excessively suppressing valid variation. This perspective motivates PumpKin, which uses dynamical kinship across predicates to supplement the few observed examples of a tail relation with plausible variations in how that relation unfolds. Predictive supplementation via imagined proposals (Pump) generates additional interaction states and screens them for compatibility before training. Kinship-guided inference nudging (Kin) draws on predictive kinship to refine relation predictions through bounded score corrections. Experiments on PVSG and SVG2-V under a supplied-track protocol show significantly improved temporal relation localization and frame-level prediction, with larger gains for tail relations."
+  },
+  {
     "title": "DOMINO: A Cause-and-Effect-Aware Graph-based Agent and Real-World Benchmark for Physically Plausible Multi-Turn Image Editing",
     "url": "http://arxiv.org/abs/2611.39488v1",
     "arxiv_id": "2611.39488v1",
