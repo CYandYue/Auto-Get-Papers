@@ -1,5 +1,48 @@
 [
   {
+    "title": "ALiBi-Bench: Activity-Linked Inter-location Benchmark for Compositional Geo-Temporal Grounding in Urban Scenes",
+    "url": "http://arxiv.org/abs/2612.13455v1",
+    "arxiv_id": "2612.13455v1",
+    "authors": [
+      "Kei Katsumata",
+      "Hina Kogure",
+      "Komei Sugiura",
+      "Taiki Miyanishi"
+    ],
+    "published": "2026-12-08T16:19:20+00:00",
+    "summary": "We introduce ALiBi-Bench to evaluate an underexplored capability in video understanding: composing spatial and temporal evidence to retrieve all qualifying activity occurrences in city-scale videos. We formalize this task as compositional geo-temporal grounding, which requires resolving spatial references, reasoning over related events and states to determine which occurrences qualify, and retrieving all activity occurrences that satisfy these conditions. Given a video, a map, and a query, a model returns every time interval in which the queried activity satisfies the specified conditions. ALiBi-Bench comprises 3,509 queries over 457 city-scale videos totaling 69.0 hours, and 79.7\\% of the queries require reasoning about the road network or across different locations. To better distinguish the capabilities of current multimodal large language models (MLLMs) and expose their limitations, we propose failure-driven iterative refinement for meta-harness-based query generation (FiRM). FiRM grounds queries in a 4D scene graph and a map and refines reusable generation procedures through evidence checks and solver failures, which yields harder queries with fewer invalid cases. Even the two strongest MLLMs, Claude Fable 5.2 and GPT-6 Astra, return all qualifying intervals with temporal IoU of at least 0.5 and no extra intervals for only 48.2\\% and 40.2\\% of queries, respectively, compared with 89.0\\% for human annotators. Our analysis shows that accuracy falls when a query relates different locations, and the drop is largest when a temporal selection depends on this geographic reference. Models also locate a referred activity far more often than they select the occurrences that satisfy an event-defined window, and accuracy further decreases with more reasoning steps. These findings indicate that current MLLMs struggle to compose geographic and temporal evidence."
+  },
+  {
+    "title": "GraphGit: A Robotic Manipulation System with Scene-Graph Memory and Checkable World Modeling",
+    "url": "http://arxiv.org/abs/2612.13192v1",
+    "arxiv_id": "2612.13192v1",
+    "authors": [
+      "Xin Long",
+      "Yue Cao",
+      "Ziyue Zhang",
+      "Guanqiu Guo",
+      "Chuan Yan",
+      "Haojia Gao",
+      "Zhuo Zou",
+      "Xueqian Wang",
+      "Bokui Chen"
+    ],
+    "published": "2026-12-08T13:46:56+00:00",
+    "summary": "Many manipulation tasks depend on things the robot can no longer see, such as how many blocks are already inside an opaque bin, which cube was highlighted a moment ago, or whether an object was moved by the robot or by a person. Vision-language-action policies act on what is currently in view and fail once the view no longer tells the whole story, and existing memories kept as text, keyframes, or predicted images make it hard to tell whether the next step has actually been completed. We present GraphGit, a manipulation system that remembers the scene as a versioned scene graph, in which every change is recorded as a typed commit together with the agent that caused it. A world model reads this history and predicts the next change the task requires. The prediction is turned into a grounded subgoal for a vision-language-action executor, and because it is written in the same form as the graph's own records, the system confirms its completion by comparing it with later observations instead of training a separate verifier. In simulation on the memory tasks of the RoboMME benchmark and on a real Piper X arm, GraphGit clearly outperforms a memoryless pi_0.5 policy in counting, object permanence, and telling the robot's own actions from a person's, and the full history of changes proves far more useful than a snapshot of the current graph. These results suggest that recording what has changed, rather than only what currently is, gives robots a memory that is both useful for planning and directly checkable."
+  },
+  {
+    "title": "HSGC-Explore: Incremental Hierarchical Scene Graph Completion for Embodied Exploration",
+    "url": "http://arxiv.org/abs/2612.12086v1",
+    "arxiv_id": "2612.12086v1",
+    "authors": [
+      "Rohit Menon",
+      "Saksham Gautam",
+      "Maren Bennewitz"
+    ],
+    "published": "2026-12-07T21:07:30+00:00",
+    "summary": "To explore unseen homes effectively, a service robot must reason beyond its current field of view (FoV). Hierarchical scene graphs (HSGs) compactly represent mapped spaces, yet relying only on already observed structure offers no guidance toward undiscovered rooms. Existing methods struggle in closed-loop exploration: dense semantic completion incurs heavy compute, while graph completion via diffusion or LLM queries introduces high latency, making both unsuitable for incremental online embodied exploration. We present \\mbox{HSGC} and \\mbox{HSGC-Explore}, an incremental hierarchical scene graph completion model and belief-guided exploration planner. At each step, \\mbox{HSGC} updates room and furniture beliefs from single-view FoV graphs capturing visible structure, furniture, small objects and relations. Using the number of rooms as a coarse prior helps the model bound how many rooms remain and anticipate plausible furniture, without requiring floor plans or room layouts. By dropping cross-view graph association our approach avoids error-prone matching across frames, while within-view room groupings preserve local context. Our recurrent memory infers room context first and then predicts plausible room furniture. In evaluation, \\mbox{HSGC} runs in 8.36\\,ms per step, improves unseen furniture and room discovery over graph-merging baselines without cross-view tracking, and \\mbox{HSGC-Explore} raises furniture-coverage AUC over observed-only exploration across 100 unseen apartments."
+  },
+  {
     "title": "SafeSG: Detect Late, Repair Early with Scene Graphs for Safer Next-Scale Autoregressive Image Generation",
     "url": "http://arxiv.org/abs/2612.10820v1",
     "arxiv_id": "2612.10820v1",
