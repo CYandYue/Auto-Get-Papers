@@ -1,5 +1,46 @@
 [
   {
+    "title": "Geometry-Aware 3D Scene Graphs for Occlusion Reasoning in Agricultural Robotics",
+    "url": "http://arxiv.org/abs/2612.15420v1",
+    "arxiv_id": "2612.15420v1",
+    "authors": [
+      "Aurora Rossi",
+      "Rohit Menon",
+      "Petra Mutzel",
+      "Maren Bennewitz"
+    ],
+    "published": "2026-12-09T18:22:17+00:00",
+    "summary": "Robots that harvest or monitor fruits must consider the visibility of the fruits and occlusions caused by leaves. Although this problem has inherent geometric symmetries, existing learned models do not explicitly exploit them. We analyze how respecting these symmetries affects not only prediction consistency but also the architectural complexity. We show that, with an appropriate geometric representation, a simple per-organ linear projection followed by leaf self-attention matches the leaf-ranking performance of state-of-the-art graph neural network (GNN) architectures. Combined with a Vector Neuron (VN) encoder, the model guarantees invariant occlusion predictions and equivariant viewpoint selection under rotations about gravity. It achieves 0.942 NDCG@3 at both 0\u00b0 and 90\u00b0, whereas the scene-graph model SG-DOR drops from 0.906 to 0.817. Trained only on synthetic peppers, it transfers without fine-tuning to real tomato and maize scans (0.939 and 0.833 versus 0.412 and 0.615), outperforming SG-DOR even after it is fine-tuned on these crops. In iterative viewpoint selection, starting from a single partial view, it finds a view with less than 20\\% occlusion for 96.9\\% of fruits within three choices."
+  },
+  {
+    "title": "AtlasFunGraph: Semantic Atlas-Guided Functional 3D Scene Graph Construction",
+    "url": "http://arxiv.org/abs/2612.14580v1",
+    "arxiv_id": "2612.14580v1",
+    "authors": [
+      "Jun Tian",
+      "Zhichao Liao",
+      "Yangqianyun Ou",
+      "Yuanhong Zhong"
+    ],
+    "published": "2026-12-09T08:45:53+00:00",
+    "summary": "Functional 3D scene graphs encode objects, functional parts, and their relationships to support scene understanding and interaction. However, existing methods struggle with fine-grained part detection and reliable functional relation inference. We propose AtlasFunGraph, a Semantic Atlas-guided framework for functional 3D scene graph construction. The Semantic Atlas progressively updates scene-specific knowledge of object and part categories, part--host ownership links, and local functional relation templates, guiding hierarchical part detection and local relation candidate generation. Hierarchical detection combines global and host-conditioned searches to improve part coverage, while local-to-remote reasoning integrates semantic, geometric, and multi-view evidence to establish local functional structures that guide remote relation inference. Experiments on SceneFun3D, FunGraph3D, and FunThor show that AtlasFunGraph outperforms the best baseline for each dataset and metric by 17.5, 13.0, and 22.0 percentage points in part node R@3, and by 11.3, 17.8, and 34.8 percentage points in overall functional triplet R@5, respectively. Downstream functional question answering further validates its utility for functional reasoning and operation planning. The code is available at https://github.com/simpletj/AtlasFunGraph"
+  },
+  {
+    "title": "When Data Scaling isn't Enough: Leveraging Video Scene Graphs to Improve Compositional Reasoning in Video-Language Models",
+    "url": "http://arxiv.org/abs/2612.14188v1",
+    "arxiv_id": "2612.14188v1",
+    "authors": [
+      "Kibum Kim",
+      "Kyle Min",
+      "Eduardo Escoto",
+      "Yueqi Wang",
+      "Julian McAuley",
+      "Chanyoung Park"
+    ],
+    "published": "2026-12-09T02:17:04+00:00",
+    "summary": "Recent research in Video-Language Models has primarily focused on developing Video Foundation Models (ViFMs) by scaling video-text pair datasets. Meanwhile, the compositional reasoning abilities of ViFMs have gained increasing attention, raising a key question: Does scaling video-text pairs consistently enhance compositional reasoning? Based on our finding that simply increasing the size of video-text pair dataset does not necessarily improve compositional reasoning ability, we explore whether this ability can be enhanced using a small, high-quality dataset instead of relying on dataset scaling. To this end, we focus on video scene graph (VidSG) datasets, which provide structured relational information, and propose SGCR-Vid, a method designed to effectively leverage this information. Specifically, SGCR-Vid consists of two branches: the Text-based Scene Graph branch, which converts VidSG into text format and generates negative samples; and the Visual-based Scene Graph branch, which incorporates structured visual relational information into video embeddings. To evaluate the effectiveness of SGCR-Vid, we apply it to two state-of-the-art ViFMs (ViCLIP and InternVideo2), demonstrating significant performance improvements on compositional reasoning benchmarks (VELOCITI and VideoCon), using less than 0.5% of the pretraining data. Our results show that compositional reasoning can be effectively enhanced using an extremely small-scale dataset."
+  },
+  {
     "title": "ALiBi-Bench: Activity-Linked Inter-location Benchmark for Compositional Geo-Temporal Grounding in Urban Scenes",
     "url": "http://arxiv.org/abs/2612.13455v1",
     "arxiv_id": "2612.13455v1",
