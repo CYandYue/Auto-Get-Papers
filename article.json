@@ -1,5 +1,80 @@
 [
   {
+    "title": "PRIMA: Plausible Human-Object-Scene Reconstruction with Interaction-Guided Multi-modal Agents",
+    "url": "http://arxiv.org/abs/2612.17240v1",
+    "arxiv_id": "2612.17240v1",
+    "authors": [
+      "Yuxuan Xue",
+      "Pradyumna YM",
+      "Margaret Kostyrko",
+      "Shaofeng Yin",
+      "Kai Xu",
+      "Gerard Pons-Moll",
+      "Haiwen Feng"
+    ],
+    "published": "2026-12-10T18:20:54+00:00",
+    "summary": "Reconstructing human activity from a single photograph requires understanding of both scene geometry and the interactions between people and their surroundings. Due to monocular ambiguity, a reconstruction can agree with the source image while leaving a person floating above a seat or reaching past an object in depth. We introduce PRIMA, a system that reconstructs editable holistic 3D scenes with separate objects and articulated people, organized around an interaction scene graph. A multi-modal agent infers person--object relations, each identifying a target entity and regions of the human body surface. These relations provide a shared specification for geometric optimization, agentic editing, and candidate assessment. A contact solver proposes bounded body updates, while an editing agent addresses unresolved checks by revising people, objects, and scene appearance. Candidate scenes are assessed against fixed criteria using geometric contact measurements and system-rendered multi-view evidence. On PROX and HOI-M3, PRIMA achieves contact F1 scores of 0.44 and 0.66, representing relative improvement by 22% and 50% over strongest baselines. Comparisons from a shared initialization show complementary benefits from relation-driven contact optimization and agentic refinement. The resulting scenes support reposing, relighting, material editing, and composition across reconstructions, enabling diverse downstream applications."
+  },
+  {
+    "title": "Scenic: Real-Time Open-Set 3D Scene Graphs from Overhead UAVs",
+    "url": "http://arxiv.org/abs/2612.16950v1",
+    "arxiv_id": "2612.16950v1",
+    "authors": [
+      "Jason Hughes",
+      "Fernando Cladera",
+      "Shenbagaraj Kannapiran",
+      "Zachary Ravichandran",
+      "Vijay Kumar",
+      "Camillo J. Taylor"
+    ],
+    "published": "2026-12-10T15:39:49+00:00",
+    "summary": "Scene graphs provide an efficient and expressive representation for robot task planning and navigation in large-scale field deployments. By embedding both semantics and traversability information, effective scene graphs enable robots to perform a variety of downstream tasks. In practice, robots operating in large-scale unstructured environments often lack access to high-quality, up-to-date scene graphs, and constructing a new graph is time-consuming, whether done through online exploration or teleoperation. Overhead UAVs provide a fast and efficient way to create scene graphs, as they can rapidly explore large environments without facing obstacles and benefit from a high vantage point. However, existing scene graph construction methods are targeted towards ground robots, as they derive objects, places, and regions from a dense reconstruction, which is challenging for an overhead UAV to produce. We introduce Scenic, an online open-set scene graph constructor for an overhead UAV equipped with a single downward-facing camera, IMU and GPS. Scenic discretizes places directly from segmentation masks, scores their traversability and localizes objects and places by multi-view back-projection onto a locally planar ground model using only the sparse landmarks of its GPS-aided visual-inertial odometry (GVIO) system. The system runs in real time on SWaP constrained hardware. We evaluate Scenic on five sites spanning urban to rural environments and show a 5.8x decrease in object localization error and a 21x decrease in misclassifications of traversable nodes compared to existing methods."
+  },
+  {
+    "title": "Unlocking Compositional Visual Generation via Reinforcement Learning",
+    "url": "http://arxiv.org/abs/2612.16496v1",
+    "arxiv_id": "2612.16496v1",
+    "authors": [
+      "Jialuo Li",
+      "Chieh-Yun Chen",
+      "Jiannan Huang",
+      "Min Shi",
+      "Fengzhe Zhou",
+      "Humphrey Shi"
+    ],
+    "published": "2026-12-10T10:22:48+00:00",
+    "summary": "We introduce Imago, an online reinforcement learning (RL) post-training recipe for compositional text-to-image (T2I) generation. While online RL can unlock latent compositional capability in pretrained T2I models, prior work centers on policy objectives and leaves evaluation, rewards, prompt corpora, and rollout sampling insufficiently explored. We first audit existing benchmarks and aesthetic metrics to build a length-stratified evaluation suite with an independent visual-appeal metric. Under this controlled protocol, preference-trained rewards may induce reward hacking; what works instead is zero-shot probability-weighted scoring (ProbScore) from a compact multimodal LLM (MLLM), which outperforms preference-trained and prompt-likelihood rewards without requiring larger backbones. Treating the prompt corpus as the RL environment, we construct scene-graph-controlled corpora and show that a two-stage short-to-long curriculum outperforms single-stage training and naive mixing. To improve rollout efficiency and diversity, we combine prefix-sharing tree sampling with training-free feature modulation and velocity norm regularization, cutting compute and gradient variance while raising accuracy. Collectively, applying this recipe yields Imago-2B, -4B, -6B, and -8B without sacrificing visual appeal, establishing open-source state-of-the-art results at 6B and 8B while closely approaching Nano-Banana~2. We release our code, prompt corpora, evaluation infrastructure, and model weights as an open recipe for T2I RL post-training."
+  },
+  {
+    "title": "OmniSG: Omni-modal Scene Graph Parser",
+    "url": "http://arxiv.org/abs/2612.16466v1",
+    "arxiv_id": "2612.16466v1",
+    "authors": [
+      "Yue Zhang",
+      "Yixin Yan",
+      "Shengqiong Wu"
+    ],
+    "published": "2026-12-10T10:01:37+00:00",
+    "summary": "Scene graphs represent a scene as object instances and their relations. Existing parsers are trained for a single modality on a fixed vocabulary, and asking a vision-language model (VLM) to generate a scene graph directly yields few objects, without grounded and persistent instances. We present OmniSG, a training-free parser that produces grounded, open-vocabulary scene graphs for images, videos, and 3D scenes, and also accepts text and RGB-D input. In its Node-First parsing, a VLM discovers the objects, a segmentation model grounds them as instances, and the VLM then judges relations pair by pair; videos and 3D scenes reuse this image core and link instances across frames and views. Because neither recall against fixed-vocabulary annotations nor image-text similarity can assess open-vocabulary outputs, humans judge every predicted object and relation. On VG150 images, PVSG videos, and 3DSSG and ScanNet++ scenes, OmniSG finds the most correct end-to-end triples in all three modalities, about 1.8 times as many as triple-first generation on images and 6.4 times as many as direct generation on videos, at the cost of lower relation precision. The project page: https://github.com/scene-graph/OmniSG."
+  },
+  {
+    "title": "CultureSim: Diverse Cultural Visual Generation via Perspective Simulation",
+    "url": "http://arxiv.org/abs/2612.16032v1",
+    "arxiv_id": "2612.16032v1",
+    "authors": [
+      "Tianci Wu",
+      "Xiaolin Chen",
+      "Jinxin Guo",
+      "Han Liu",
+      "Yinwei Wei",
+      "Huaiwen Zhang",
+      "Mong-Li Lee",
+      "Wynne Hsu"
+    ],
+    "published": "2026-12-10T03:18:23+00:00",
+    "summary": "Cultural visual generation aims to generate images and videos that faithfully depict social activities in a target culture. Existing methods mainly focus on cultural faithfulness and tend to generate only the most typical form of an activity. However, the same activity often takes different forms across regions and social groups. To generate such diverse forms, we propose CultureSim, a multi-agent cultural simulation framework for diverse and faithful cultural visual generation. To support the simulation, we construct the Diverse Cultural Persona Dataset with 1,211 personas from 16 countries, where each persona is tied to a specific region and one category of cultural activities. Agents conditioned on these personas first describe the activity independently and then review the descriptions of one another, which yields a global description pool. CultureSim then identifies distinct scenes representing different forms of the activity and selects scene-specific descriptions through an optimization strategy. Finally, the selected descriptions are organized into scene graphs that capture element relationships and spatial arrangements, which are transformed into prompts for image and video generation. Extensive experiments demonstrate that CultureSim outperforms existing methods in both cultural faithfulness and generation diversity."
+  },
+  {
     "title": "Geometry-Aware 3D Scene Graphs for Occlusion Reasoning in Agricultural Robotics",
     "url": "http://arxiv.org/abs/2612.15420v1",
     "arxiv_id": "2612.15420v1",
