@@ -1,5 +1,37 @@
 [
   {
+    "title": "Navigating Experts, Merging Online: LoRA Retrieval and Fusion for Continual Adaptation in Semantic Segmentation",
+    "url": "http://arxiv.org/abs/2612.24711v1",
+    "arxiv_id": "2612.24711v1",
+    "authors": [
+      "Michele Antonazzi",
+      "Alejandra C. Hernandez",
+      "Waqas Ali",
+      "Jos\u00e9 Araujo",
+      "Yixi Cai",
+      "Olov Andersson",
+      "Patric Jensfelt"
+    ],
+    "published": "2026-12-15T15:43:30+00:00",
+    "summary": "Open-Vocabulary Semantic Segmentation (OVSS) is a key perception capability for autonomous mobile robots, yet its accuracy degrades under domain shift, especially indoors, where a robot moves frequently between heterogeneous rooms and scenes. Standard continual test-time adaptation methods require costly online fine-tuning and risk overfitting to the current domain. In contrast, model merging methods adapt once before deployment or select experts independently per frame, neglecting the temporal correlation in the robot's data stream. To bridge the gap between them, we propose NEMO (Navigating Experts, Merging Online), a training-free framework for continual test-time adaptation of OVSS models. From a library of domain-specific LoRA experts, NEMO retrieves the most relevant adapters at each frame via multi-descriptor indexing and introduces a continual merging strategy to fuse adapters over time. On ScanNet and ScanNet++, and with two OVSS architectures, NEMO consistently outperforms state-of-the-art model merging baselines. We further validate it on a scene graph generated with data from a real robot-mounted RGB-D camera, demonstrating its effectiveness for real-world deployments of autonomous robots."
+  },
+  {
+    "title": "GAMES: Hierarchical Graph-Guided Agentic Modeling for Editable Scenes from Multi-View RGB Images",
+    "url": "http://arxiv.org/abs/2612.23639v1",
+    "arxiv_id": "2612.23639v1",
+    "authors": [
+      "Li Lv",
+      "Shijie Wang",
+      "Bofeng Wu",
+      "Yu Chen",
+      "Haoxuan Zhao",
+      "Jianfei Ge",
+      "Jiangjian Xiao"
+    ],
+    "published": "2026-12-15T03:13:20+00:00",
+    "summary": "Reconstructing interactive, editable scenes from multi-view RGB images requires accurate object geometry, appearance, and spatial relationships, together with individually manipulable objects. Existing methods often struggle to faithfully recover object shapes and layouts. We present GAMES, an agentic framework that turns spatial dependencies into an explicit reconstruction schedule. Specifically, GAMES combines predicted geometry with multi-view instance evidence to construct a hierarchical scene graph encoding support and attachment relations. We combine procedural modeling with image-to-3D generation to initialize the scene, accommodating both interactive structures and complex geometry. Guided by the hierarchy, the agent refines object geometry and layout against the original observations in parent-to-child order, with subsequent corrections informed by the updated scene context. Geometric corrections take the form of part-parameter edits for procedural assets and control-lattice deformations for generated meshes. The framework further recovers missed objects as independent assets, corrects contact gaps and interpenetration, and alternates material and lighting refinement. The resulting scenes closely match the observed geometry, layout, and appearance. On ScanNet++ and Replica, GAMES achieves lower Chamfer distance and higher F@5cm than all evaluated baselines, and leads on PSNR, SSIM, and LPIPS on held-out views."
+  },
+  {
     "title": "Lost in Translation: Bridging What and Where in Reasoning Segmentation",
     "url": "http://arxiv.org/abs/2612.21425v1",
     "arxiv_id": "2612.21425v1",
@@ -33,6 +65,24 @@
     ],
     "published": "2026-12-13T13:23:37+00:00",
     "summary": "Surgical scene understanding requires identifying interactions and spatial relations among instruments and anatomical structures. Scene graphs encode these relationships, but instrument-anatomy combinations alone do not determine current actions, making visual grounding essential for relation prediction. We introduce SSGraph, an instrument-centered scene graph representation that organizes localized entities around surgical instruments and explicitly encodes their action and spatial relations. Building on this representation, we develop SSGraph-R1, an 8B vision-language model for visually grounded surgical scene graph generation.In Stage I, Visually Grounded Supervised Fine-Tuning augments graph supervision with local feature recovery and an image-attention constraint to encourage relation predictions grounded in current visual evidence. Stage II, Graph-Centered Reinforcement Learning, uses GRPO with a graph-quality reward to address the mismatch between token-level supervision and graph-level evaluation, while a quality-gated visual-attention reward maintains visual guidance. We curate SSGraph-Scenes, a laparoscopic cholecystectomy image-graph dataset for graph generation, and introduce SSGraph-Bench, a multitask visual question-answering benchmark for downstream understanding. With generated graphs as context, our approach achieves 70.20% average accuracy across the seven task families in SSGraph-Bench, exceeding its backbone and GPT-6 Astra by 17.93 and 11.35 percentage points, respectively."
+  },
+  {
+    "title": "SSGraph: Learning Visually Grounded Scene Graphs for Surgical Understanding",
+    "url": "http://arxiv.org/abs/2612.20754v2",
+    "arxiv_id": "2612.20754v2",
+    "authors": [
+      "Yiguo Fan",
+      "Chen Zhang",
+      "Tianqi Yang",
+      "Yunxi Tang",
+      "Yusuke Iwasawa",
+      "Yutaka Matsuo",
+      "Qian Niu",
+      "Kwok Wai Samuel Au",
+      "Xiangyu Chu"
+    ],
+    "published": "2026-12-13T13:23:37+00:00",
+    "summary": "Surgical scene understanding requires identifying interactions and spatial relations among instruments and anatomical structures. Scene graphs encode these relationships, but instrument-anatomy combinations alone do not determine current actions, making visual grounding essential for relation prediction. We introduce SSGraph, an instrument-centered scene graph representation that organizes localized entities around surgical instruments and explicitly encodes their action and spatial relations. Building on this representation, we develop SSGraph-R1, an 8B vision-language model for visually grounded surgical scene graph. In Stage I,Visually Grounded Supervised Fine-Tuning augments graph supervision with local feature recovery and an image-attention constraint to encourage relation predictions grounded in current visual evidence. Stage II, Graph-Centered Reinforcement Learning, uses GRPO with a graph-quality reward to address the mismatch between token-level supervision and graph-level evaluation, while a quality-gated visual-attention reward maintains visual guidance. We curate SSGraph-Scenes, a laparoscopic cholecystectomy image-graph dataset for graph generation, and introduce SSGraph-Bench, a multitask visual question-answering benchmark for downstream understanding. With generated graphs as context, our approach achieves 70.20% average accuracy across the seven task families in SSGraph-Bench, exceeding its backbone and GPT-6 Astra by 17.93 and 11.35 percentage points, respectively."
   },
   {
     "title": "Vec-DESPOT: Vectorized Belief-Tree Search on CPUs for Online POMDP Planning",
