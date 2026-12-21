@@ -1,5 +1,33 @@
 [
   {
+    "title": "LSM-VLM: Combining Long- and Short-Term Memory with a World Model for 3D Spatial Reasoning",
+    "url": "http://arxiv.org/abs/2612.30223v1",
+    "arxiv_id": "2612.30223v1",
+    "authors": [
+      "Jiageng Liu",
+      "Nirav Savaliya",
+      "Faizan Siddiqui",
+      "Sahith Reddy Chada",
+      "Enna Sachdeva"
+    ],
+    "published": "2026-12-18T07:33:49+00:00",
+    "summary": "A video can show every object in a question yet omit the viewpoint needed to answer it. LSM-VLM combines a long-term scene graph with a short-term bird's-eye-view map for 3D spatial reasoning. A vision-language model selects a target node in the graph. If the video covers the target pose, the system retrieves a frame. Otherwise, a world model generates views along a path planned on the map. To limit the effect of hallucinations, we update map cells using geometric confidence and admit objects to the graph only when the map supports them. Reusing observed views reduces world-model calls from 2.4 to 1.7 per question on VSI-Bench. With Qwen3-VL-8B, LSM-VLM scores 69.2% on VSI-Bench and 63.6% on SQA3D. It gains 7.7 points over the fine-tuned backbone on VSI-Bench, including 27.4 on relative direction and 18.8 on route planning."
+  },
+  {
+    "title": "Neuro-Symbolic AI-Augmented BIM Framework for View-Conditioned Element Selection",
+    "url": "http://arxiv.org/abs/2612.29801v1",
+    "arxiv_id": "2612.29801v1",
+    "authors": [
+      "Meng-Ju Hsieh",
+      "Suhyung Jang",
+      "Sylvain Hellin",
+      "Pei-Yu Wu",
+      "Andr\u00e9 Borrmann"
+    ],
+    "published": "2026-12-18T00:01:51+00:00",
+    "summary": "Building information modeling (BIM) system users refer to building objects through viewports, whereas artificial intelligence (AI) agents operate on BIM data structures. This egocentric-referential and allocentric-context mismatch remains unresolved in interactive element selection, a fundamental step in agent-augmented BIM authoring. We propose the ReferBIM framework, a neuro-symbolic framework for view-conditioned element selection combining (1) large language model (LLM)-based semantic parsing, (2) view-conditioned scene graph (VCSG)-based symbolic candidate formation, (3) vision-language model (VLM)-based visual assessment, and (4) grammatical-number-aware selection and abstention. We also introduce ifc-bench-VG, a 1,000-referring expression visual-grounding benchmark covering 15 BIM models. Evaluated with the Qwen3-VL series, the ReferBIM framework achieves 83.0% exact selection accuracy after calibration and outperforms native VLM grounding by 17.0-23.8 percentage points without calibration. It reduces latency by 74.8% and abstains on 94 of 96 zero-target references. This demonstrates that neuro-symbolic composition can bridge human referential intent and BIM-linked identities with a local 4B VLM."
+  },
+  {
     "title": "Evaluating Foundation Models and Language Reasoning over Explicit and Implicit Command Understanding for Indoor Navigation",
     "url": "http://arxiv.org/abs/2612.27440v1",
     "arxiv_id": "2612.27440v1",
